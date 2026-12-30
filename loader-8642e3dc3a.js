@@ -1,5 +1,5 @@
 (async function(){
- const urls=['campus-00-5f5e900b91.bin', 'campus-01-15186f3c20.bin', 'campus-02-7b53d06cb3.bin', 'campus-03-a2b55d2554.bin', 'campus-04-d991cd3812.bin', 'campus-05-c07df74584.bin', 'campus-06-303afc27cb.bin', 'campus-07-2e027aa8c7.bin', 'campus-08-36b7f322de.bin', 'campus-09-4df05d50f7.bin', 'campus-10-51ea1e8dbf.bin', 'campus-11-f78b1721d9.bin', 'rooms-beb74a61cf.bin', 'surfaces-57721451cc.bin', 'hdsigns-geo-070165656b.bin'],block=8388608,mesh=new Uint8Array(92644122),n=urls.length-3,total=103806509,lengths=[8388608, 8388608, 8388608, 8388608, 8388608, 8388608, 8388608, 8388608, 8388608, 8388608, 8388608, 369434, 3352557, 7742802, 67028]
+ const urls=['campus-00-8a152a2ba1.bin', 'campus-01-06391bccde.bin', 'campus-02-639eae2fcb.bin', 'campus-03-0a5f4ccccf.bin', 'campus-04-a96892657f.bin', 'campus-05-0b5471dd89.bin', 'campus-06-cc8419f179.bin', 'campus-07-7f8a951ad0.bin', 'campus-08-1926370f32.bin', 'campus-09-ba62f05447.bin', 'campus-10-0575530a25.bin', 'campus-11-3335927067.bin', 'rooms-358f9ab31d.bin', 'surfaces-6849f51686.bin', 'hdsigns-geo-b7ad02ce8c.bin'],block=8388608,mesh=new Uint8Array(92644122),n=urls.length-3,total=104404304,lengths=[8388608, 8388608, 8388608, 8388608, 8388608, 8388608, 8388608, 8388608, 8388608, 8388608, 8388608, 369434, 3950352, 7742802, 67028]
  const text=document.getElementById('info'),progress=document.querySelector('#splash progress')
  const CACHE='zy2-campus-assets-v3'
  let completed=0,queue=0,cachedCount=0,rooms,floor,hdsigns,cache=null
@@ -62,7 +62,7 @@
   progress.setAttribute('value','66');progress.value=66
   window.readyCampus={web:true,mesh:()=>mesh,hdsigns:()=>hdsigns,rooms:()=>rooms,floor:()=>{delete window.readyCampus;return floor}}
   const a=document.createElement('script')
-  a.src='./app-4e9cb867b8.js'
+  a.src='./app-74688d5e0b.js'
   a.onerror=()=>{text.textContent='启动失败，请刷新重试'}
   document.body.append(a)
  }catch(e){
