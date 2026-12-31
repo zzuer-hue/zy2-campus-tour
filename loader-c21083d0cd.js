@@ -62,7 +62,7 @@
   progress.setAttribute('value','66');progress.value=66
   window.readyCampus={web:true,mesh:()=>mesh,hdsigns:()=>hdsigns,rooms:()=>rooms,floor:()=>{delete window.readyCampus;return floor}}
   const a=document.createElement('script')
-  a.src='./app-74688d5e0b.js'
+  a.src='./app-6ab9ecf387.js'
   a.onerror=()=>{text.textContent='启动失败，请刷新重试'}
   document.body.append(a)
  }catch(e){
